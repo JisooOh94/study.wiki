@@ -7,6 +7,7 @@
    * 실시간 주식정보, 영상 통화 리소스 등...
 
 > Mime type : Http 메세지 Body에 담겨있는 데이터의 포맷, Header의 Content-Type 으로 명시
+
 > Http 메세지 Body에는 텍스트 뿐만 아니라 이진 데이터(이미지, 비디오, 버튼..) 또한 담을 수 있음
 
 ## URI
