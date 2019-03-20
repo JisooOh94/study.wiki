@@ -24,12 +24,12 @@
 # 응답메시지 렌더링 과정
 ![image](https://user-images.githubusercontent.com/48702893/54668902-61ef5180-4b33-11e9-9016-9cc53250ba31.png)
 ## 1. 로딩
-* 서버로부터 응답받은 리소스 스트림을 로드
+* 서버로부터 응답받은 리소스 스트림을 로더가 로드
 ## 2. HTML 문서 파싱(DOM Tree 생성)
 * HTML/XML 파서로 리소스 스트림에서 HTML태그를 파싱해 DOM 트리 구성
 ![image](https://user-images.githubusercontent.com/48702893/54668789-16d53e80-4b33-11e9-910e-0e39ae0cd31e.png)
 ## 3. CSS 파일 파싱 (스타일 구조체 생성)
-* 모든 CSS 데이터(외부 css 데이터, 내부 inline css 데이터)를 이용해 스타일 구조체 생성
+* 모든 CSS 데이터(외부 css 데이터, 내부 inline css 데이터)를 참조해 스타일 구조체 생성
 ## 4. 렌더 트리 생성
 * DOM Tree와 스타일 구조체를 이용해 렌더 트리 생성
 * 브라우저에 표시될 노드로 구성
