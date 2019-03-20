@@ -37,4 +37,26 @@
    > 서버는 리소스 전체를 응답해줌, 클라이언트에서 전달받은 리소스의 일부만을 출력
 ***
 # 단축 URL
+* 리소스 내부에 리소스를 기술할경우 리소스 url 을 간결하게 작성하는 방법
+   > url : 절대 url(full url) / 상대 url(단축 url)
+* 상대 url을 절대 url로 변환하여 리소스 접근
+* 상대 url이 포함되어있는 리소스의 기저 url 참조
+   > 상대 url : /login.html<br>
+   > 상위 url : http://navercorp.com/root/index.html<br>
+   > 기저 url : http://navercorp.com/root<br>
+   > 기저 + 상대 url : http://navercorp.com/root/login.html
+* 상대 -> 절대 url 변환 과정
+   1. 기저 url 탐색
+   2. url 분해
+   3. 기저 + 상대 url 결합
+***
+# url 확장
+* 브라우저에 사용자가 url 입력시 자동으로 full url을 완성해주는 기능
+* 호스트명 확장 : 사용자가 입력한 단어를 포함하고있는 사이트를 검색하여 확장
+* 히스토리 확장 : 사용자가 이전에 방문했던 사이트 url중에서 검색하여 확장
+***
+# url 문자 집합
+* US-ASCII 문자 집합 사용
+* US-ASCII 에서 url로 사용이 금지된 문자들은 이스케이프 문자로 인코딩하여 사용
+* 이스케이프 문자 : % + 16진수 아스키 코드
 
