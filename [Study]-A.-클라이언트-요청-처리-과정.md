@@ -22,6 +22,7 @@
 ***
 
 # 응답메시지 렌더링 과정
+![image](https://user-images.githubusercontent.com/48702893/54668902-61ef5180-4b33-11e9-9016-9cc53250ba31.png)
 ## 1. 로딩
 * 서버로부터 응답받은 리소스 스트림을 로드
 ## 2. HTML 문서 파싱(DOM Tree 생성)
